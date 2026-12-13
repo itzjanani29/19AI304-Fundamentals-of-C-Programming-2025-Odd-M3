@@ -4,7 +4,7 @@
 ## 6. Implementation of string manipulation.
 # Ex.No:11
   Formulate a C program to convert a given decimal number into its binary equivalent and display it.
-# Date : 
+# Date : 15/10/2026
 # Aim:
 To formulate a C program to convert a decimal number into its binary equivalent and display it.
 # Algorithm:
@@ -41,7 +41,7 @@ Thus, the program was implemented and executed successfully, and the required ou
 # IAPR-3- Module 3 - FoC
 # Ex.No:12
   Develop a C program to read a matrix and find its saddle point. A saddle point is an element that is the minimum in its row and also the maximum in its column. If such an element exists, display its position and value.
-# Date : 
+# Date : :15/10/2026
 # Aim:
   To develop a C program that inputs a matrix, checks each row for its minimum element, verifies whether that element is also the maximum in its corresponding column, and displays the saddle point and its position if it exists.
 # Algorithm:
@@ -71,8 +71,9 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 9: 
   Stop
 # Program:
-<img width="877" height="611" alt="image" src="https://github.com/user-attachments/assets/e4ed3aba-3547-4ff5-a654-65ee2cca77e2" />
-<img width="877" height="620" alt="image" src="https://github.com/user-attachments/assets/1963a364-39cd-4005-82b0-fbf35250bd39" />
+<img width="795" height="621" alt="image" src="https://github.com/user-attachments/assets/4bc30be9-55c9-4c5d-a28d-4152b9e97119" />
+<img width="762" height="636" alt="image" src="https://github.com/user-attachments/assets/6c757c09-88b8-494e-8546-ac9bb3d13b57" />
+
 
 # Output:
 <img width="578" height="683" alt="image" src="https://github.com/user-attachments/assets/1f52d884-9ad7-40fc-9817-96a5be60dca6" />
@@ -85,7 +86,7 @@ Thus, the program was implemented and executed successfully, and the required ou
 # IAPR-3- Module 3 - FoC
 # Ex.No:13
   Formulate a C program to reverse a string entered by the user and display the reversed string.
-# Date : 
+# Date : 15/10/2026
 # Aim:
   To formulate a C program that reads a string from the user, reverses it, and prints the reversed string.
 # Algorithm:
@@ -110,7 +111,11 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 10: 
   Stop
 # Program:
+<img width="538" height="618" alt="image" src="https://github.com/user-attachments/assets/2ec0abd8-b54c-41aa-a79f-6d63db40c66b" />
+
 # Output:
+<img width="367" height="342" alt="image" src="https://github.com/user-attachments/assets/745ccf59-14e3-41d2-9f0a-e81d414d74a0" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -118,7 +123,7 @@ Thus, the program was implemented and executed successfully, and the required ou
 # IAPR-3- Module 3 - FoC
 # Ex.No:14
   Formulate a C program to count the frequency of each character in a given string and display the count of every character.
-# Date : 
+# Date : 15/10/2026
 # Aim:
   To formulate a C program that accepts a string from the user and calculates the frequency of each character in the string.
 # Algorithm:
@@ -144,7 +149,11 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 8:
   Stop
 # Program:
+<img width="547" height="615" alt="image" src="https://github.com/user-attachments/assets/cbb5a2d9-9326-4c16-bf71-d002c8a05fdf" />
+
 # Output:
+<img width="306" height="387" alt="image" src="https://github.com/user-attachments/assets/0f2743e3-53b0-448b-a5a7-7e31a173c7cc" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -153,7 +162,7 @@ Thus, the program was implemented and executed successfully, and the required ou
 # IAPR-3- Module 3 - FoC
 # Ex.No:15
   Formulate a C program to remove duplicate words from a given string and display the string with only unique words.
-# Date : 
+# Date : 15/10/2026
 # Aim:
   To formulate a C program to remove duplicate words from a given string and display the string with only unique words.
 # Algorithm:
@@ -178,6 +187,9 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 8: 
   Stop
 # Program:
+<img width="783" height="613" alt="image" src="https://github.com/user-attachments/assets/65fb55e8-eaa9-4e75-ab3c-908e1ecc2ac9" />
+<img width="728" height="593" alt="image" src="https://github.com/user-attachments/assets/af43bbe9-e64f-46cf-bce9-fe2cbd27423d" />
+
 # Output:
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
