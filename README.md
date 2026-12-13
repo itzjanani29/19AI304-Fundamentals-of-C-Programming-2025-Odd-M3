@@ -191,6 +191,8 @@ Thus, the program was implemented and executed successfully, and the required ou
 <img width="728" height="593" alt="image" src="https://github.com/user-attachments/assets/af43bbe9-e64f-46cf-bce9-fe2cbd27423d" />
 
 # Output:
+<img width="692" height="266" alt="image" src="https://github.com/user-attachments/assets/7cbd2733-4106-4700-b941-94871f8d80db" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
