@@ -28,7 +28,11 @@ To formulate a C program to convert a decimal number into its binary equivalent 
 ### Step 8: 
    Stop
 # Program:
+<img width="862" height="692" alt="image" src="https://github.com/user-attachments/assets/4ea40619-45ea-4a66-b732-1ca3f384f114" />
+
 # Output:
+<img width="368" height="681" alt="image" src="https://github.com/user-attachments/assets/99b98df3-99e3-4b75-9629-034bc3612e39" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -67,7 +71,12 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 9: 
   Stop
 # Program:
+<img width="877" height="611" alt="image" src="https://github.com/user-attachments/assets/e4ed3aba-3547-4ff5-a654-65ee2cca77e2" />
+<img width="877" height="620" alt="image" src="https://github.com/user-attachments/assets/1963a364-39cd-4005-82b0-fbf35250bd39" />
+
 # Output:
+<img width="578" height="683" alt="image" src="https://github.com/user-attachments/assets/1f52d884-9ad7-40fc-9817-96a5be60dca6" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
